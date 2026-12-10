@@ -4,6 +4,9 @@ title: "Projects Overview"
 
 ## All Projects
 
+### [Mapping the Wild](mapping-the-wild.html)
+I used R to see how route layout and scenery relate to trail ratings across national parks.
+
 ### [Exploratory Data Analysis Project](eda.qmd)
 **Description**: Pick a dataset and explore it to discover insights and answer questions.
 

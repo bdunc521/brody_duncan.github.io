@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - projects/mapping-the-wild.html
 
 website:
   title: "Brody Duncan's Data Science Portfolio"

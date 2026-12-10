@@ -28,6 +28,11 @@ I built this site using [Quarto](https://quarto.org/) and host it on [GitHub Pag
 ::: {.grid}
 
 ::: {.g-col-6}
+### [Mapping the Wild](projects/mapping-the-wild.html)
+I used R to see how route layout and scenery relate to trail ratings across national parks.
+:::
+
+::: {.g-col-6}
 ### [Supreme Court Data Aquisition](projects/supreme_court_data_aquisition.qmd)
 See how I gather data from different sources and prepare it for analysis.
 :::
